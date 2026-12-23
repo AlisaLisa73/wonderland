@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Алиса Закирова — портфолио дизайнера</title>
+  <meta name="description" content="Портфолио Алисы Закировой. Афиши и айдентика, книжная графика, иллюстрации, 3D-модели и творческие проекты в Стране чудес.">
+  <meta name="theme-color" content="#251736">
+  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="assets/ace.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/touch.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" href="assets/forest.webp" as="image">
+  <link rel="preload" href="assets/rabbit.webp" as="image">
+</head>
+<body id="home">
+  <div class="intro" hidden>
+    <canvas role="img" aria-label="Белый кролик сверяется с часами и прыгает в нору"></canvas>
+    <button id="skip"><span data-en="Skip intro">Пропустить</span> <span aria-hidden="true">→</span></button>
+  </div>
+  <div id="page">
+    <a class="skip-link" href="#works" data-en="Skip to work">Перейти к работам</a>
+    <div class="floating" aria-hidden="true">
+      <div class="playing red"><span class="rank red">A<b>♥</b></span>♥<span class="rank red">A<b>♥</b></span></div>
+      <div class="playing"><span class="rank">A<b>♠</b></span>♠<span class="rank">A<b>♠</b></span></div>
+      <div class="playing red"><span class="rank red">A<b>♦</b></span>♦<span class="rank red">A<b>♦</b></span></div>
+      <div class="playing"><span class="rank">K<b>♣</b></span>♣<span class="rank">K<b>♣</b></span></div>
+      <div class="playing red"><span class="rank red">Q<b>♥</b></span>♥<span class="rank red">Q<b>♥</b></span></div>
+      <div class="playing red"><span class="rank red">J<b>♦</b></span>♦<span class="rank red">J<b>♦</b></span></div>
+      <div class="playing"><span class="rank">A<b>♠</b></span>♠<span class="rank">A<b>♠</b></span></div>
+      <div class="playing"><span class="rank">A<b>♣</b></span>♣<span class="rank">A<b>♣</b></span></div>
+      <div class="playing red"><span class="rank red">K<b>♥</b></span>♥<span class="rank red">K<b>♥</b></span></div>
+      <div class="playing"><span class="rank">A<b>♠</b></span>♠<span class="rank">A<b>♠</b></span></div>
+    </div>
+    <header class="header wrap">
+      <a class="brand" href="#home" aria-label="A♥ — Алиса Закирова">A<span>♥</span></a>
+      <nav id="nav" aria-label="Разделы сайта">
+        <a href="#about" data-en="About me">Обо мне</a>
+        <a href="#works" data-en="Work">Работы</a>
+        <a href="#contact" data-en="Contact">Контакты</a>
+      </nav>
+      <div class="actions">
+        <button id="replay" hidden aria-label="Повторить вступление" title="Повторить вступление">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/><path d="M11 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button id="language" hidden aria-label="EN — English">EN</button>
+        <button id="menu" hidden aria-controls="nav" aria-expanded="false" aria-label="Меню"><span></span></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero night" aria-labelledby="title">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="marquee" aria-hidden="true"></div>
+        <img class="watch" src="assets/watch.svg" alt="">
+        <img class="key" src="assets/key.svg" alt="">
+        <div class="fan">
+          <div class="card back">
+            <span class="rank">K<b>♣</b></span>
+            <img src="assets/works/2.webp" alt="">
+            <span class="rank">K<b>♣</b></span>
+          </div>
+          <div class="card back">
+            <span class="rank red">K<b>♦</b></span>
+            <img src="assets/works/35.webp" alt="">
+            <span class="rank red">K<b>♦</b></span>
+          </div>
+          <div class="card back">
+            <span class="rank red">J<b>♥</b></span>
+            <img src="assets/works/47.webp" alt="">
+            <span class="rank red">J<b>♥</b></span>
+          </div>
+          <div class="card back">
+            <span class="rank red">J<b>♦</b></span>
+            <img src="assets/works/5.webp" alt="">
+            <span class="rank red">J<b>♦</b></span>
+          </div>
+          <div class="card back">
+            <span class="rank">Q<b>♠</b></span>
+            <img src="assets/works/26.webp" alt="">
+            <span class="rank">Q<b>♠</b></span>
+          </div>
+          <div class="card back">
+            <span class="rank red">Q<b>♥</b></span>
+            <img src="assets/works/45.webp" alt="">
+            <span class="rank red">Q<b>♥</b></span>
+          </div>
+          <div class="card front cats">
+            <span class="rank red">A<b>♥</b></span>
+            <span class="window"><img src="assets/cats.webp" alt="Алиса с двумя котами"></span>
+            <span class="rank red">A<b>♥</b></span>
+          </div>
+        </div>
+        <h1 id="title"><img src="assets/alice-ru.webp" alt="Алиса" width="1434" height="435"><span class="sr" data-en=" Zakirova — designer portfolio"> Закирова — портфолио дизайнера</span></h1>
+      </section>
+      <section id="about" class="paper about" aria-labelledby="about-title">
+        <div class="bio">
+          <p class="label" data-en="Chapter 01">Глава 01</p>
+          <h2 id="about-title" data-en="Who am I?">Кто же я?</h2>
+          <p data-en="I’m Alice Zakirova. I study Information Technology in Design. I draw, create visual identities and build miniature worlds in 3D.">Я Алиса Закирова. Учусь на направлении «Информационные технологии в дизайне». Рисую, разрабатываю айдентику и собираю маленькие миры в 3D.</p>
+          <p data-en="I can illustrate a story, design a poster or create a visual identity for your project.">Могу проиллюстрировать историю, сделать афишу или придумать фирменный стиль для вашего проекта.</p>
+        </div>
+        <div class="tools">
+          <h3 data-en="My tools">Мои инструменты</h3>
+          <ul>
+            <li>Figma</li><li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>CorelDRAW</li>
+            <li>Cinema 4D</li><li>Substance Painter</li><li>After Effects</li><li>Unity</li>
+          </ul>
+          <h4 data-en="Programming and web development">Программирование и веб-разработка</h4>
+          <p>Python · C# · JavaScript · HTML · CSS</p>
+        </div>
+      </section>
+      <section id="works" aria-labelledby="works-title">
+        <div class="paper works-head">
+          <p class="label" data-en="Chapter 02">Глава 02</p>
+          <h2 id="works-title" data-en="My little wonders">Мои маленькие чудеса</h2>
+        </div>
+        <div id="galleries"></div>
+        <noscript><div class="fallback">
+          <a href="assets/works/47.webp"><img src="assets/works/47.webp" loading="lazy" alt="Орнамент со змеями"></a>
+          <a href="assets/works/6.webp"><img src="assets/works/6.webp" loading="lazy" alt="Розы и шипы"></a>
+          <a href="assets/works/29.webp"><img src="assets/works/29.webp" loading="lazy" alt="Человеку нужен человек"></a>
+          <a href="assets/works/43.webp"><img src="assets/works/43.webp" loading="lazy" alt="Геометрический пейзаж"></a>
+          <a href="assets/works/2.webp"><img src="assets/works/2.webp" loading="lazy" alt="Абстрактная геометрия"></a>
+          <a href="assets/works/34.webp"><img src="assets/works/34.webp" loading="lazy" alt="Окружности и треугольники"></a>
+          <a href="assets/works/30.webp"><img src="assets/works/30.webp" loading="lazy" alt="Природа и технологии"></a>
+          <a href="assets/works/51.webp"><img src="assets/works/51.webp" loading="lazy" alt="Игра престолов"></a>
+          <a href="assets/works/52.webp"><img src="assets/works/52.webp" loading="lazy" alt="Мой сосед Тоторо"></a>
+          <a href="assets/works/0.webp"><img src="assets/works/0.webp" loading="lazy" alt="Рапунцель"></a>
+          <a href="assets/works/40.webp"><img src="assets/works/40.webp" loading="lazy" alt="Список Шиндлера"></a>
+          <a href="assets/works/53.webp"><img src="assets/works/53.webp" loading="lazy" alt="Алфавит Гарри Поттера"></a>
+          <a href="assets/works/27.webp"><img src="assets/works/27.webp" loading="lazy" alt="Типографический натюрморт"></a>
+          <a href="assets/works/17.webp"><img src="assets/works/17.webp" loading="lazy" alt="Логотипы"></a>
+          <a href="assets/works/24.webp"><img src="assets/works/24.webp" loading="lazy" alt="Симметрия"></a>
+          <a href="assets/works/35.webp"><img src="assets/works/35.webp" loading="lazy" alt="Planetarium"></a>
+          <a href="assets/works/5.webp"><img src="assets/works/5.webp" loading="lazy" alt="Вне гравитации"></a>
+          <a href="assets/works/41.webp"><img src="assets/works/41.webp" loading="lazy" alt="Золотой час"></a>
+          <a href="assets/works/26.webp"><img src="assets/works/26.webp" loading="lazy" alt="Афина"></a>
+          <a href="assets/works/8.webp"><img src="assets/works/8.webp" loading="lazy" alt="Горностай"></a>
+          <a href="assets/works/28.webp"><img src="assets/works/28.webp" loading="lazy" alt="Стилизация горностая"></a>
+          <a href="assets/works/39.webp"><img src="assets/works/39.webp" loading="lazy" alt="Лиса и заяц"></a>
+          <a href="assets/works/48.webp"><img src="assets/works/48.webp" loading="lazy" alt="Девушка в цветах"></a>
+          <a href="assets/works/45.webp"><img src="assets/works/45.webp" loading="lazy" alt="Волшебник и фея"></a>
+          <a href="assets/works/33.webp"><img src="assets/works/33.webp" loading="lazy" alt="Гарри Поттер"></a>
+          <a href="assets/works/18.webp"><img src="assets/works/18.webp" loading="lazy" alt="Повелитель времени"></a>
+          <a href="assets/works/20.webp"><img src="assets/works/20.webp" loading="lazy" alt="Двухэтажное здание"></a>
+          <a href="assets/works/14.webp"><img src="assets/works/14.webp" loading="lazy" alt="Вид спереди"></a>
+          <a href="assets/works/44.webp"><img src="assets/works/44.webp" loading="lazy" alt="Сказочный домик"></a>
+          <a href="assets/works/unity.webp"><img src="assets/works/unity.webp" loading="lazy" alt="Приключение в пустыне"></a>
+          <a href="assets/video/mapping.mp4"><img src="assets/video/mapping.webp" loading="lazy" alt="Код культуры · МФМ 2026"></a>
+          <a href="assets/video/backstage.mp4"><img src="assets/video/backstage.webp" loading="lazy" alt="Как мы работали"></a>
+          <a href="assets/video/motion.mp4"><img src="assets/video/motion.webp" loading="lazy" alt="Орнамент в движении"></a>
+          <a href="assets/video/travel.mp4"><img src="assets/video/travel.webp" loading="lazy" alt="Путешествие по России"></a>
+          <a href="assets/video/snow.mp4"><img src="assets/video/snow.webp" loading="lazy" alt="Новогодний шар"></a>
+          <a href="assets/works/23.webp"><img src="assets/works/23.webp" loading="lazy" alt="Мастерская времени"></a>
+          <a href="assets/works/pofaktu.webp"><img src="assets/works/pofaktu.webp" loading="lazy" alt="ПоФакту!"></a>
+          <a href="assets/works/yourmove.webp"><img src="assets/works/yourmove.webp" loading="lazy" alt="Твой Ход · Санкт-Петербург"></a>
+          <a href="assets/video/school.mp4"><img src="assets/video/school.webp" loading="lazy" alt="Кадровая школа"></a>
+        </div></noscript>
+      </section>
+      <section id="contact" class="contact night" aria-labelledby="contact-title">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="invitation">
+          <p class="label" data-en="Chapter 03">Глава 03</p>
+          <h2 id="contact-title" data-en="Let’s make magic">Давай сотворим чудо</h2>
+          <a class="email" href="mailto:alisaza_13@mail.ru">alisaza_13@mail.ru <span aria-hidden="true">↗</span></a>
+        </div>
+        <img class="cat" width="1536" height="1024" src="assets/cheshire.webp" loading="lazy" alt="Улыбающийся Чеширский кот на ветке с розами">
+      </section>
+    </main>
+    <footer class="wrap ending paper">
+      <h2 data-en="Was it all a dream?">Всё это было сном?</h2>
+      <button id="wake" aria-pressed="false" hidden>Проснуться</button>
+      <p data-en="© Alice Zakirova">© Алиса Закирова</p>
+      <a href="#home" aria-label="Наверх">↑</a>
+    </footer>
+  </div>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <button class="close" aria-label="Закрыть" autofocus>×</button>
+    <div class="exhibit">
+      <div class="media"></div>
+      <aside class="details" aria-labelledby="viewer-title">
+        <p class="folio"></p>
+        <h2 id="viewer-title">Просмотр работы</h2>
+        <div class="angles"></div>
+        <div class="comment"></div>
+      </aside>
+    </div>
+    <div class="controls">
+      <button class="prev" aria-label="Предыдущая работа">←</button>
+      <output aria-live="polite"></output>
+      <button class="next" aria-label="Следующая работа">→</button>
+    </div>
+  </dialog>
+  <script src="js/gsap.min.js"></script>
+  <script src="js/works.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

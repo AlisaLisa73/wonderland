@@ -1,0 +1,30 @@
+# Иллюстрации сайта
+
+Использован встроенный ImageGen. Файлы для сайта сохранены в формате WebP. Для надписи использован приложенный образец леттеринга. Ниже приведены запросы к генератору.
+
+## Кролик
+
+assets/rabbit.webp
+
+Use case: illustration-story. Create a production animation sprite sheet on transparent background. Landscape 2048 x 1536. EXACT uniform 4 columns by 3 rows of invisible cells, TWELVE separate drawings, ONE complete character centered within each square with clear empty margins between cells. No grid lines, labels, shadows, decoration or background. Original White Rabbit from the public domain Lewis Carroll story. Gorgeous detailed hand-painted Victorian fairytale gouache and fine ink illustration with warm moonlit fur, large expressive dark brown eye, little pink nose and long lined pink ears, fluffy tail, wears a tailored deep burgundy velvet waistcoat with gold buttons, holds a visibly large ROUND golden pocket watch with an ivory clock dial in his front paw in EVERY frame. Side view going RIGHT, charming, small and elegant, anatomically believable animal proportions. Maintain exact same design. This is an animator's keyframe sequence of ONE rabbit hopping, exaggerated pose changes, all faces look RIGHT.
+Top row: 1) sitting upright looking at the watch, 2) looking up right with ears pricked, 3) leaning forward bending legs, 4) crouched low like a spring, ears bending back.
+Middle row: 5) taking off going up to right, extending hind legs, 6) leaping on upward diagonal ears trailing, 7) stretched out horizontal midair, feet trailing left, 8) forepaws reaching down, legs tucking under.
+Bottom row: 9) landing forepaws on ground butt up, 10) compact compressed crouch after landing, 11) steep nose dive down right into a hole (do not draw hole), 12) diving straight DOWN head first with tail, hind legs and feet up in air. No overlapping between drawings, never crop. 4x3 grid of 12 individual cells.
+
+## Лес и нора
+
+assets/forest.webp
+
+Use case: illustration-story. Ultra wide cinematic full bleed 2:1 landscape, an exquisite whimsical magical forest clearing for an Alice in Wonderland illustrated book. Deep indigo midnight and rich violet twilight with layered receding blue purple tree silhouettes, glowing soft beams of warm peach moonlight through mist, tiny golden fireflies, elaborate curving tree trunks framing both far edges, wild pink rose vines, red fly agaric mushrooms, ferns and tiny periwinkle blue flowers at the bottom corners. Textured classic hand painted fantasy gouache with fine detailed fine art brushwork and elegant curled shapes, rich chiaroscuro and beautiful color. Camera low to ground. IMPORTANT composition for an animation backdrop: open flat clear violet-mossy ground running horizontally across the whole foreground at 74 percent of image height. On the RIGHT of the clearing centered at x=69%, y=75% a large beautiful mysterious rabbit hole IN THE GROUND, a wide dark open horizontal elliptical pit in perspective, 22% image width, 15% of image height, with inviting glowing golden fairy dust spiraling into its inky black violet depths, the rim is lined with curved golden roots, moss, little lit mushrooms and flower petals. Make it very clear it is a horizontal pit in floor facing up, no doorway. Empty clearing from x20% through x57% for the character. No animals, no people, no text, no clock, no frames or borders. Background art only.
+
+## Леттеринг
+
+assets/alice-ru.webp, assets/alice-en.webp
+
+Use case: logo-brand. Use image 1 as a style reference for hand-painted decorative title calligraphy. Make a transparent sprite sheet containing exactly TWO separate gorgeous hand-lettered versions of one name as two centered horizontal lines of equal size separated by a large transparent gap. Top line ONLY "Алиса" in Russian Cyrillic, with five clearly readable Cyrillic letters А л и с а, graceful tall initial capital and lowercase flowing letterforms (the и has a connecting diagonal like u, no dot). Bottom line ONLY "Alice" in Latin English. Same size and style, no other words. Wide canvas. Adapt the sample's upper red title and lower peach title into one warm color scheme of luminous light peach highlights at the top, flowing into rose pink and raspberry at the bottom, bold curvy fairytale lettering, very dimensional painted beveled edges, thin warm creamy highlights, deep cranberry shadows, long elegant swashes, ascenders and curls, whimsical slender pale gold leafy vines winding around strokes, a small red white-spotted mushroom growing from one stroke in each word, a few tiny gold stars. Keep strokes bold readable and graceful. A richly illustrated book title to be used on a dark violet background but output transparent. No backdrop, no panels, no border, no extra words, no cropping.
+
+## Чеширский кот
+
+assets/cheshire.webp
+
+Use case: illustration-story. Isolated, full-body original Cheshire Cat from Lewis Carroll's Victorian book Alice in Wonderland on a transparent background. Wide 3:2. A bewitchingly beautiful fluffy longhaired striped mauve violet and dark plum cat, bright pink stripes, large luminous turquoise feline eyes with slit pupils, long curving whiskers, a little pink nose, sweeping tufted ears and an iconic enormous mischievous crescent shaped WHITE TOOTHY GRIN across the entire cheeky face. Charming, friendly and mysterious, not scary. Looking straight at the viewer, reclined languidly on a thin twisting dark tree branch, chin near one velvet paw, one paw dangles below, magnificent enormous bushy pink and violet banded tail curls up on the right in a whimsical spiral. A few delicate leaves and little blush pink roses on the branch. Character fills the frame surrounded by a little clear margin. Exquisite lush hand-painted gouache with very fine fur details, elegant shape language, soft peach and lavender rim light sparkling along the edges against transparency, vintage fantasy storybook illustration. Single isolated cutout, no background or frame, no text, no lettering. Original character design, no movie adaptations.
